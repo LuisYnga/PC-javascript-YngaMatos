@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de pedidos</title>
+</head>
+
+<body>
+    <h1>Registro de pedidos</h1>
+
+    <label for="cliente">Nombre del cliente:</label>
+    <input type="text" id="cliente">
+    <br><br>
+
+    <label for="producto">Producto:</label>
+    <input type="text" id="producto">
+    <br><br>
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad">
+    <br><br>
+
+    <label for="precio">Precio unitario (S/):</label>
+    <input type="number" id="precio" step="0.01">
+    <br><br>
+
+    <button type="button" id="btnRegistrar">Registrar pedido</button>
+
+    <div id="resultado"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
